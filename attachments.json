@@ -17,5 +17,6 @@
   {"name":"Ton","subject":"National Forest Inventory series — Courses 1–8","label":"Certificate — Why a national forest inventory?","url":"viewer.html?file=ton-nfi-course1-certificate.pdf"},
   {"name":"Tock","subject":"National Forest Inventory series — Courses 1–8","label":"Certificate — Why a national forest inventory?","url":"viewer.html?file=tock-nfi-course1-certificate.pdf"},
   {"name":"Sokoun","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — GHG Inventory","url":"viewer.html?file=sokoun-ghg-inventory-certificate.pdf"},
-  {"name":"Sokoun","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — Focus on Land Use","url":"viewer.html?file=sokoun-ghg-focus-land-use-certificate.pdf"}
+  {"name":"Sokoun","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — Focus on Land Use","url":"viewer.html?file=sokoun-ghg-focus-land-use-certificate.pdf"},
+  {"name":"Chris","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — GHG Inventory","url":"viewer.html?file=chris-ghg-inventory-certificate.pdf"}
 ]
