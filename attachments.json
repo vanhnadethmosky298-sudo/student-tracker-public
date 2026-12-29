@@ -20,5 +20,7 @@
   {"name":"Sokoun","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — Focus on Land Use","url":"viewer.html?file=sokoun-ghg-focus-land-use-certificate.pdf"},
   {"name":"Chris","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — GHG Inventory","url":"viewer.html?file=chris-ghg-inventory-certificate.pdf"},
   {"name":"Jo","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — Focus on Land Use","url":"viewer.html?file=jo-ghg-focus-land-use-certificate.pdf"},
-  {"name":"Jo","subject":"National Forest Inventory series — Courses 1–8","label":"Certificate — Why a national forest inventory?","url":"viewer.html?file=jo-nfi-course1-certificate.pdf"}
+  {"name":"Jo","subject":"National Forest Inventory series — Courses 1–8","label":"Certificate — Why a national forest inventory?","url":"viewer.html?file=jo-nfi-course1-certificate.pdf"},
+  {"name":"Tock","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — GHG Inventory","url":"viewer.html?file=tock-ghg-inventory-certificate.pdf"},
+  {"name":"Tock","subject":"GHG Inventory and Uncertainty Assessment","label":"Certificate — Focus on Land Use","url":"viewer.html?file=tock-ghg-focus-land-use-certificate.pdf"}
 ]
